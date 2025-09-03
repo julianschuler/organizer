@@ -154,7 +154,13 @@ class OrganizerWindow(Window):
                         if new_selected >= 0:
                             self.item_drawers[new_selected].highlight(conf.SELECT_MASK)
             elif self.active_drawer is None:
-                self.activate_drawer(self.get_box(0, 0).subelems[-1])
+                if motion in [
+                    key.MOTION_DOWN,
+                    key.MOTION_UP,
+                    key.MOTION_LEFT,
+                    key.MOTION_RIGHT,
+                ]:
+                    self.activate_drawer(self.get_box(0, 0).subelems[-1])
             else:
                 self.move(motion)
 
@@ -176,7 +182,7 @@ class OrganizerWindow(Window):
 
     def clear_all(self):
         """Clear all selections, highlights and text input"""
-        for drawer, items in self.found:
+        for drawer, _ in self.found:
             drawer.highlight()
         self.found = []
         self.item_list.select()
