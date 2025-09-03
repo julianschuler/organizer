@@ -529,8 +529,8 @@ class ItemList:
         # create document
         self.text_box = Label(
             "",
-            conf.FONT_NAME,
-            conf.FONT_SIZE,
+            font_name=conf.FONT_NAME,
+            font_size=conf.FONT_SIZE,
             width=1,
             multiline=True,
             anchor_y="top",
