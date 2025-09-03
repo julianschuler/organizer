@@ -3,7 +3,7 @@
 
 
 ## Overview
-I recently printed myself the [Various Size Stackable Resistor Storage Box](https://www.printables.com/prints/7643 "https://www.printables.com/prints/7643") by termlimit to store all my electronics utilities and other small items. With around 270h of print time and around 5.3kg of filament this was neither a short nor cheap endeavour, but it fits my needs better than every storage system I could find for sale.
+I recently printed myself the [Various Size Stackable Resistor Storage Box](https://www.printables.com/prints/7643 "https://www.printables.com/prints/7643") by termlimit to store all my electronics utilities and other small items. With around 270h of print time and around 5.3kg of filament this was neither a short nor cheap endeavor, but it fits my needs better than every storage system I could find for sale.
 To keep track of all my items without labels I wrote this graphical interface in python using pyglet. See [How to use](#how-to-use) for a detailed description of the functionality.
 
 
@@ -19,7 +19,7 @@ Now, everything is prepared for the initial setup.
 
 
 ## Setting up the organizer
-Before starting the programm, the layout of the organizer has to be configured first by
+Before starting the program, the layout of the organizer has to be configured first by
 editing [`organizer.conf`](organizer.conf).
 In the first lines labels (single letters) are defined and assigned a number. All boxes with the same label will later have its number as amount of drawers.
 
@@ -59,12 +59,12 @@ uv run organizer.py
 A drawer can be selected by clicking on them or navigating to it using the arrow keys and hitting enter. By clicking somewhere else within the window or hitting enter again, the drawer is unselected. Hit the escape key to remove all highlighting.
 If no drawer is selected, the text field serves as a search bar, listing all items containing the search terms and highlighting their corresponding drawers. By using the arrow keys, one item of the list can be selected, its drawer is being highlighted in a different color. You can hit enter to select the drawer to e.g. add items to it.
 
-Example: All drawers containing the term "item" are highlighted, the drawer with "Item 2" is selected and highlighted seperately:
+Example: All drawers containing the term "item" are highlighted, the drawer with "Item 2" is selected and highlighted separately:
 ![Example for search function](img/example1.png)
 
 When a drawer is selected, items can be added, removed or renamed. An item can be added by typing its name to the text field and hitting enter. By selecting an item with the arrow keys and hitting the delete key, it will be removed. Attention: This process can't be undone! An item can be renamed by selecting it and hitting enter, hitting enter again saves all changes, escape discards them. To unselect the current drawer, hit the escape key or navigate up until no item is selected and hit enter.
 
-Example: The top left drawer is selected, it containes three items. Items can now be added to it, removed or renamed:
+Example: The top left drawer is selected, it contains three items. Items can now be added to it, removed or renamed:
 ![Example for items in a drawer](img/example2.png)
 
 

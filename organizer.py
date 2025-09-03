@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 from pyglet import app
-from pyglet.graphics import Batch, Group
+from pyglet.graphics import Batch
 
 from gui import Groups, OrganizerGUI, OrganizerWindow
 from model import Organizer

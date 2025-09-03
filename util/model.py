@@ -20,7 +20,7 @@ class Box(Element):
 
 
 class Drawer(Element):
-    """Drawer, can countain multiple Items"""
+    """Drawer, can contain multiple Items"""
 
     def __init__(self, items=[]):
         super().__init__(items)

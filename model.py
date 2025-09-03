@@ -145,7 +145,7 @@ class Box(Element):
 
 
 class Drawer(Element):
-    """Drawer, can countain multiple Items"""
+    """Drawer, can contain multiple Items"""
 
     subelem_name = "items"
 

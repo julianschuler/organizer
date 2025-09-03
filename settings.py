@@ -3,7 +3,7 @@ import os
 f_dir = os.path.dirname(__file__)
 
 # *** general settings ***
-# char produced by enter/return at on_text event, possibly OS spcific
+# char produced by enter/return at on_text event, possibly OS specific
 CHAR_ENTER = "\r"
 FIND_MIN_LENGTH = 3
 

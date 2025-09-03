@@ -67,7 +67,7 @@ class OrganizerWindow(Window):
         self.organizer = organizer
 
     def on_draw(self):
-        """Window content needs to be redrawn, resize contents if necassary"""
+        """Window content needs to be redrawn, resize contents if necessary"""
         self.clear()
         if self.width != self.prev_w or self.height != self.prev_h:
             self.prev_w = self.width
@@ -264,7 +264,7 @@ class OrganizerGUI(model.Element):
             boxes_gui.append(
                 BoxGUI(box.subelems, box.x, box.y, box.w, box.h, batch, groups)
             )
-        # intialize parent class with newly created boxes_gui
+        # initialize parent class with newly created boxes_gui
         super().__init__(boxes_gui)
         self.w = organizer.w
         self.h = organizer.h
@@ -278,7 +278,7 @@ class OrganizerGUI(model.Element):
                 self.rect.height = window_h * (1 - 2 * conf.WINDOW_MARGIN)
                 self.rect.width = self.rect.height * self.w / self.h
                 self.rect.x = self.rect.y = window_h * conf.WINDOW_MARGIN
-                # calulate text input position and width
+                # calculate text input position and width
                 text_x = self.rect.width + 2 * self.rect.x
                 text_y = window_h * (1 - conf.WINDOW_MARGIN) - text_input.rect.height
                 text_w = max(0, window_w - text_x - self.rect.x)
@@ -333,12 +333,12 @@ class BoxGUI(model.Element):
         drawers_gui = []
         for drawer in drawers:
             drawers_gui.append(DrawerGUI(drawer.subelems, self, batch, groups))
-        # intialize parent class with newly created drawers_gui
+        # initialize parent class with newly created drawers_gui
         super().__init__(drawers_gui)
 
     def resize(self, x, y, w, h, bm, dm, hh, ht):
         """Resize the box and its subelements to a given pixel size"""
-        # calcultate drawer parameters
+        # calculate drawer parameters
         drawer_num = len(self.subelems)
         module_h = (h - 2 * bm) / drawer_num
         drawer_w = w - 2 * (bm + dm)
@@ -447,7 +447,7 @@ class DrawerGUI(model.Element):
         return self.subelems
 
     def find(self, str):
-        """Return all items containting str together with the drawer"""
+        """Return all items containing str together with the drawer"""
         items = []
         for item in self.subelems:
             items += item.find(str)
@@ -559,7 +559,7 @@ class ItemList:
             group=groups[1],
         )
         self.select_rect.visible = False
-        # initialze member variables
+        # initialize member variables
         self.lines = 0
         self.select_num = 0
         self.items = []
